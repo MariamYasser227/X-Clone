@@ -1,0 +1,189 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>X</title>
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/leftSide.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/posts.css" />
+    <link rel="stylesheet" href="css/rightSide.css" />
+    <link rel="stylesheet" href="css/explor.css" />
+
+    <link rel="stylesheet" href="css/bookmarks.css" />
+    <link rel="icon" href="assets/icons/X-icon.png" />
+  </head>
+
+  <body>
+    <div class="mainPage">
+      <aside class="leftSideMenu">
+        <div class="container">
+          <a href="#" class="logo">
+            <img src="assets/icons/X-icon.png" alt="X logo" />
+          </a>
+
+          <nav class="menu">
+            <ul class="menuList">
+              <li>
+                <a href="index.html" class="menuItem active"
+                  ><img
+                    src="assets/icons/home.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Home</span></a
+                >
+              </li>
+
+              <li>
+                <a href="explore.html" class="menuItem"
+                  ><img
+                    src="assets/icons/explore.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Explore</span></a
+                >
+              </li>
+
+              <li>
+                <a href="notification.html" class="menuItem"
+                  ><img
+                    src="assets/icons/notifications.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Notifications</span></a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="menuItem"
+                  ><img
+                    src="assets/icons/connect.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Connect</span></a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="menuItem"
+                  ><img
+                    src="assets/icons/chat.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Chat</span></a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="menuItem"
+                  ><img
+                    src="assets/icons/grok.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Grok</span></a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="menuItem"
+                  ><img
+                    src="assets/icons/community.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Communities</span></a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="menuItem"
+                  ><img
+                    src="assets/icons/X-icon.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Premium</span></a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="menuItem"
+                  ><img
+                    src="assets/icons/profile.png"
+                    class="menuIcon"
+                    alt=""
+                  /><span>Profile</span></a
+                >
+              </li>
+
+              <li class="more-container">
+                <a href="#" class="menuItem" id="moreBtn">
+                  <img src="assets/icons/more.png" class="menuIcon" alt="" />
+                  <span>More</span>
+                </a>
+
+                <div class="dropdown-menu" id="moreDropdown">
+                  <a href="bookmarks.html" class="menuItem"
+                    ><img src="assets/icons/save.png" /> Bookmarks</a
+                  >
+                </div>
+              </li>
+              <li>
+                <button class="menuItem" id="themeBtn">
+                  <img src="assets/icons/switch.png" class="menuIcon" alt="" />
+                  <span>Switch Theme</span>
+                </button>
+              </li>
+            </ul>
+
+            <button class="postButton">Post</button>
+          </nav>
+
+          <section class="userProfile">
+            <div class="content">
+              <img
+                src="assets/images/ana.png"
+                alt="User Avatar"
+                class="avatar"
+              />
+
+              <div class="userInfo">
+                <span class="name">mariam yasser</span>
+
+                <span class="handle">@mariamyass71202</span>
+              </div>
+
+              <div class="moreIcon">...</div>
+            </div>
+          </section>
+        </div>
+      </aside>
+
+      <main class="mainFeed">
+        <header class="Top">
+          <button onclick="goBack()" class="back-btn">
+            <img src="assets/icons/backarrow.png" alt="Back" />
+          </button>
+
+          <h2>Bookmarks</h2>
+        </header>
+        <div class="searchBar">
+          <img src="assets/icons/explore.png" class="searchIcon" alt="Search" />
+          <input
+            type="text"
+            placeholder="Search bookmarks"
+            class="searchInput"
+          />
+        </div>
+        <div class="Topic"></div>
+
+        <section class="postsGrid" id="postsGrid"></section>
+      </main>
+
+      <aside class="rightSide"></aside>
+    </div>
+
+    <script type="module" src="js/index.js"></script>
+  </body>
+</html>
